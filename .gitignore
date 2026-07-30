@@ -1,12 +1,14 @@
-# Build output
+# ─── Build output ────────────────────────────────────────────────────────────
 node_modules/
 dist/
 
-# Environment
+# ─── Test & coverage artefacts ───────────────────────────────────────────────
 coverage/
-.vitest/
 .nyc_output/
 test-results/
+.vitest/
+
+# Test snapshots (vitest / jest) — never commit snapshot files
 **/__snapshots__/
 *.snap
 *.snapshot
@@ -15,46 +17,51 @@ testsnapshot/
 testSnapshot/
 test-snapshot/
 test-snapshots/
-.env
-.env.local
-*.env.*
 
-# TypeScript incremental build info
+# ─── TypeScript build artefacts ──────────────────────────────────────────────
 *.tsbuildinfo
 
-# OS metadata
-.DS_Store
-Thumbs.db
+# ─── Environment / secrets ───────────────────────────────────────────────────
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+*.env.*
 
-# Task / scratch files
-*.log
+# ─── Scratch / task files ────────────────────────────────────────────────────
 task1.md
 task2.md
 task3.md
 task4.md
 somzilla.md
 
-# Test snapshots & temporary output
-**/__snapshots__/
-*.snap
-/tmp/
+# ─── Profiling / instrumentation output ─────────────────────────────────────
 *.profile.json
 *.speedscope.json
+*.cpuprofile
+*.heapprofile
 
-# IDE / editor
+# ─── Temporary files ─────────────────────────────────────────────────────────
+/tmp/
+*.tmp
+*.temp
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── OS metadata ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ─── IDE / editor ────────────────────────────────────────────────────────────
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# Logs
-*.log
-npm-debug.log*
-# Editor / IDE
-.idea/
-*.swp
-*.swo
 *~
-# Temp files
-*.tmp
-*.temp
+*.suo
+*.user
